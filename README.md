@@ -13,9 +13,9 @@ Current state (release of **2026-11-06**):
 | | |
 |---|---|
 | Total routes | 39,402 |
-| Individually verified against an official source | **14,913** (37.8%) |
-| Corrections applied to the seed data so far | 4,773 |
-| Destinations fully verified | 42 of 199 |
+| Individually verified against an official source | **39,346** (99.9%) |
+| Corrections applied to the seed data so far | 9,052 |
+| Destinations fully verified | 174 of 199 (the other 25 are complete except for a small number of routes no official source settles, each documented) |
 
 Unverified rows carry the seed value and are marked `verified = false`. They are a starting point, not a claim. The verification queue is worked in the open: progress, corrections and sources are published in the [data changelog](https://visafreely.com/changelog/), and regime-level changes are tracked on the [visa policy changes](https://visafreely.com/visa-policy-changes/) page.
 
