@@ -28,7 +28,7 @@ Scope: ordinary passports, short tourist/short-visit entry. Work, study, residen
 
 ## Provenance and licence
 
-The seed layer derives from the open [passport-index-dataset](https://github.com/ilyankou/passport-index-dataset) (MIT), snapshot February 2026. Corrections and verification are original work by visafreely: 39,349 of 39,402 routes are verified against official government sources, with corrections in a public changelog on visafreely.com.
+The seed layer derives from the open [passport-index-dataset](https://github.com/ilyankou/passport-index-dataset) (MIT), snapshot February 2026. Corrections and verification are original work by visafreely: 39,386 of 39,402 routes are verified against official government sources, with corrections in a public changelog on visafreely.com.
 
 - Basic dataset (this release): **CC BY-NC 4.0** — non-commercial use, credit visafreely.com.
 - Seed portions remain under the upstream MIT licence.
